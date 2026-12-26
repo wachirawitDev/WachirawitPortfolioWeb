@@ -20,6 +20,7 @@ export function ProfileImage({ src, alt, initials }: ProfileImageProps) {
           alt={alt}
           fill
           priority
+          unoptimized
           sizes="(max-width: 768px) 260px, 280px"
           className="object-cover object-top"
           onError={() => setHasError(true)}
