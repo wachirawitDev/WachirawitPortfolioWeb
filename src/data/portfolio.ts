@@ -113,7 +113,10 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     items: [
       { name: "Next.js", context: "App Router / SSR" },
       { name: "React", context: "Component UI" },
+      { name: "Quasar", context: "Vue UI Framework" },
       { name: "NestJS", context: "Backend API" },
+      { name: "Express", context: "Backend API" },
+      { name: "Node.js", context: "Backend Runtime" },
     ],
   },
   {
@@ -121,15 +124,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     category: "Databases",
     description: "ออกแบบ Schema และจัดการข้อมูลทั้งเชิงสัมพันธ์และ NoSQL",
     items: [
+      { name: "PostgreSQL", context: "Relational DB" },
       { name: "MySQL", context: "Relational DB" },
       { name: "MongoDB", context: "Document DB" },
+      { name: "Prisma", context: "ORM" },
+      { name: "Supabase", context: "BaaS & Postgres" },
     ],
   },
   {
     id: "tools",
     category: "Developer Tools",
-    description: "สภาพแวดล้อมการพัฒนาหลักที่ใช้เป็นประจำ",
+    description: "สภาพแวดล้อมการพัฒนาและเครื่องมือที่ใช้เป็นประจำ",
     items: [
+      { name: "Docker", context: "Containers" },
+      { name: "Git / GitHub", context: "Version Control" },
       { name: "VS Code", context: "Web & API Dev" },
       { name: "Android Studio", context: "Mobile Dev" },
     ],
